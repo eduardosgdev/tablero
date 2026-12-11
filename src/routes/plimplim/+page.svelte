@@ -142,7 +142,7 @@ function reproducirCelebracion() {
 </svelte:head>
 
 <main class="h-full w-full box-border overflow-hidden bg-gradient-to-b from-sky-200 via-white to-blue-300 p-3">
-    <section class="mx-auto flex h-[810px] max-w-5xl flex-col gap-2">
+    <section class="mx-auto flex h-[750px] max-w-5xl flex-col gap-2">
 
         <!-- PREGUNTA -->
         <div class="shrink-0 rounded-3xl bg-gray-200 p-3 text-center shadow-lg">

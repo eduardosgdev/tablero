@@ -331,7 +331,7 @@
 ></audio>
 
 
-<main class="h-[850px] w-full box-border overflow-hidden bg-gradient-to-b from-sky-100 via-white to-purple-50 p-3">
+<main class="h-[750px] w-full box-border overflow-hidden bg-gradient-to-b from-sky-100 via-white to-purple-50 p-3">
 
     <section class="mx-auto flex h-full  flex-col gap-3">
 
