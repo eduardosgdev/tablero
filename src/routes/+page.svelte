@@ -41,7 +41,7 @@
 </svelte:head>
 
 <main class="h-full w-full box-border overflow-hidden bg-gradient-to-b from-sky-100 via-white to-purple-50 p-3">
-    <section class="mx-auto flex h-auto max-w-5xl flex-col justify-center gap-4 ">
+    <section class="mx-auto flex h-[810px] w-full flex-col justify-center gap-4 ">
         <header class="text-center">
             <h1 class="text-4xl sm:text-5xl font-black text-sky-700">
                 ¡Vamos a jugar!
@@ -56,9 +56,9 @@
             {#each juegos as juego}
     <a
         href={juego.ruta}
-        class={`group flex h-64 w-full  items-center justify-center
+        class={`group flex h-full w-full  items-center justify-center
         overflow-hidden rounded-3xl border-4 border-white
-        sm:h-50
+        sm:h-72
         ${juego.color}
         shadow-md transition-all duration-300
         hover:-translate-y-2 hover:shadow-xl

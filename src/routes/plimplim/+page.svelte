@@ -142,7 +142,7 @@ function reproducirCelebracion() {
 </svelte:head>
 
 <main class="h-full w-full box-border overflow-hidden bg-gradient-to-b from-sky-200 via-white to-blue-300 p-3">
-    <section class="mx-auto flex h-auto max-w-5xl flex-col gap-2">
+    <section class="mx-auto flex h-[810px] max-w-5xl flex-col gap-2">
 
         <!-- PREGUNTA -->
         <div class="shrink-0 rounded-3xl bg-gray-200 p-3 text-center shadow-lg">
@@ -169,7 +169,7 @@ function reproducirCelebracion() {
         </div>
 
         <!-- GRID DE PERSONAJES -->
-        <div class="grid flex-1  min-h-0 grid-cols-3 grid-rows-2 gap-2">
+        <div class="grid flex-1  min-h-0 grid-cols-3  gap-2">
 
             {#each personajesMezclados as personaje (personaje.nombre)}
 
@@ -190,17 +190,12 @@ function reproducirCelebracion() {
                             <img
                                 src={`/img/plim/${personaje.nombre}.png`}
                                 alt={personaje.nombre}
-                                class="max-h-full h-24 max-w-full object-contain
+                                class="max-h-full h-36 max-w-full object-contain
                                 transition-transform duration-300
                                 group-hover:scale-110"
                             />
 
                         </div>
-
-                    <span class="mt-1 shrink-0 rounded-full bg-white/90 px-3 py-1
-                        text-xs font-black capitalize text-gray-800 shadow-sm">
-                        {personaje.nombre}
-                    </span>
 
                 </button>
 

@@ -331,13 +331,13 @@
 ></audio>
 
 
-<main class="h-[610px] w-full box-border overflow-hidden bg-gradient-to-b from-sky-100 via-white to-purple-50 p-3">
+<main class="h-[850px] w-full box-border overflow-hidden bg-gradient-to-b from-sky-100 via-white to-purple-50 p-3">
 
-    <section class="mx-auto flex h-full max-w-5xl flex-col gap-3">
+    <section class="mx-auto flex h-full  flex-col gap-3">
 
         <!-- CABECERA -->
 
-        <header class="flex shrink-0 items-center justify-between rounded-3xl bg-white p-4 shadow-md">
+        <!-- <header class="flex shrink-0 items-center justify-between rounded-3xl bg-white p-4 shadow-md">
 
             <div>
                 <h1 class="text-xl font-black text-purple-600 sm:text-3xl">
@@ -361,12 +361,12 @@
 
             </div>
 
-        </header>
+        </header> -->
 
 
         <!-- PREGUNTA -->
 
-        <div class="flex shrink-0 flex-col items-center gap-2 rounded-3xl bg-white p-3 shadow-md">
+        <div class="flex w-full  flex-col items-center gap-2 rounded-3xl bg-white p-3 shadow-md">
 
             <h2 class="text-center text-lg font-black text-gray-700 sm:text-2xl">
                 ¿Qué animal hace este sonido?
@@ -402,7 +402,7 @@
                     <img
                         src={animal.imagen}
                         alt={animal.nombre}
-                        class="h-full max-h-32 w-full object-contain transition-transform duration-300 group-hover:scale-110 sm:max-h-40"
+                        class="h-full  w-full object-contain transition-transform duration-300 group-hover:scale-110 sm:max-h-60"
                     />
 
                 </button>
